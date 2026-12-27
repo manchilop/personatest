@@ -4,7 +4,7 @@
 # Push to `main` and GitHub Actions rebuilds and deploys your card.
 # ⚠️  This repository is public: only add details you are happy to share.
 
-template: minimal # minimal | professional | creative
+template: professional # minimal | professional | creative
 
 site:
   lang: es # en | es
@@ -21,7 +21,7 @@ profile:
 
 contact:
   email: manuchicalopez@gmail.com
-  phone: "+34 603 48 57 93"
+  phone: "+34 603 18 37 91"
   website: 
 
 links:
